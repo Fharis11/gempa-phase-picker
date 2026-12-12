@@ -1,0 +1,9 @@
+data/
+runs/
+results/
+notebooks/
+tests/
+**/__pycache__
+*.h5
+*.pt
+.git

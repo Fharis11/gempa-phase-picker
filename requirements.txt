@@ -1,0 +1,15 @@
+# Paket yang sudah ada di Google Colab: torch, numpy, scipy, pandas, matplotlib, h5py, tqdm
+torch>=2.3
+numpy
+scipy
+pandas
+matplotlib
+h5py
+tqdm
+obspy
+seisbench        # Fase 5–6 (pretrained & Iquique)
+onnx
+onnxruntime
+gradio>=4
+plotly
+tabulate

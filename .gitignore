@@ -1,0 +1,8 @@
+data/
+runs/
+*.h5
+*.hdf5
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+notebooks/executed/*.done
