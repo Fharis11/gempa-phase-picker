@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+onnxruntime
+gradio>=4
+plotly
+obspy
